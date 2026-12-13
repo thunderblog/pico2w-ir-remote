@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# 画像（回路図はスクリプトで作り直せるので上げない）
+*.png
+*.svg
+*.jpg
+
+# OS
+Thumbs.db
+.DS_Store
