@@ -26,7 +26,7 @@ import ir_send
 BUTTON_PIN = 16
 BUTTON_PRESSED = 1          # Grove のボタンは押すと 1（逆なら 0 にする）
 DEBOUNCE_MS = 50            # チャタリング（接点のばたつき）を無視する時間
-REPEAT = 2                  # 1回押したら同じ信号を何回送るか（届きにくいときは増やす）
+REPEAT = 1                  # 1回押したら同じ信号を何回送るか（届きにくいときは増やす）
 LED_ON_MS = 150
 
 # ボタンを押すたびに、この順番で送る（ir_send.SIGNALS の名前）
