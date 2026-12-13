@@ -179,8 +179,11 @@ def describe(result):
     if f == "NEC":
         if result.get("repeat"):
             return "NEC リピート（押しっぱなし）"
-        return "NEC addr=0x{:02X} cmd=0x{:02X}{}".format(
-            result["address"], result["command"], "" if result["command_ok"] else "（反転が合わない）")
+        data = " ".join("{:02X}".format(b) for b in result["bytes"])
+        if result["command_ok"]:
+            return "NEC addr=0x{:02X} cmd=0x{:02X} [{}]".format(result["address"], result["command"], data)
+        # 時間の決まりは NEC だが、データが「コマンドとその反転」の形になっていない機器もある
+        return "NEC形式 32bit [{}]（反転の組ではない独自データ）".format(data)
     if f == "AEHA":
         return "AEHA T={}us {}bit data={}".format(
             result["t_us"], result["bit_count"], " ".join("{:02X}".format(b) for b in result["bytes"]))
