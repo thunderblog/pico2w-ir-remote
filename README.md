@@ -139,3 +139,7 @@ python -m pytest
 
 - 自分の家の家電で試してください
 - MicroPython の `dict` は書いた順に並ぶとは限りません。`ir_send.py` の信号の一覧はリストで持っています
+
+## ライセンス
+
+[MIT License](LICENSE)
