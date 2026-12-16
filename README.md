@@ -1,5 +1,7 @@
 # pico2w-ir-remote
 
+日本語 | [English](README.en.md)
+
 Raspberry Pi Pico 2W（MicroPython）で、家の赤外線リモコンの信号を受信・解析して、同じ信号を送り返すプロジェクトです。
 
 受信したパルスの長さから方式（NEC・家製協 AEHA・SONY）を見分け、データのバイト列を取り出します。
